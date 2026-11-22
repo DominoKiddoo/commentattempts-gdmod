@@ -19,7 +19,7 @@ class $modify(MyShareCommentLayer, ShareCommentLayer) {
 		bool m_ignoreAttempts;
 	};
 
-	bool init(gd::string title, int charLimit, CommentType type, int ID, gd::string desc) {
+	bool init(std::string title, int charLimit, CommentType type, int ID, std::string desc) {
 		if (!ShareCommentLayer::init(title, charLimit, type, ID,  desc)) return false;
 
 		if (type == CommentType::Level) {
